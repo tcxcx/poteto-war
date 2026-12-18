@@ -1,0 +1,9 @@
+{
+  "name": "poteto-war",
+  "description": "Closed-loop adversarial multi-agent MCP testing wired into live PostHog MCP Analytics ($mcp_tool_call) traces: Round 1 swarm assault, ClickHouse forensics and PII scan, disjoint parallel root-cause fixes, and Round 2 before/after proof.",
+  "version": "1.0.0",
+  "author": {
+    "name": "tcxcx"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Poteto War",
+      "description": "Closed-loop adversarial multi-agent MCP testing wired into live PostHog MCP Analytics ($mcp_tool_call) traces: Round 1 swarm assault, ClickHouse forensics and PII scan, disjoint parallel root-cause fixes, and Round 2 before/after proof.",
+      "skills": ["poteto-war"]
+    }
+  ]
+}
