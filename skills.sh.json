@@ -4,7 +4,7 @@
   "groupings": [
     {
       "title": "Poteto War",
-      "description": "Closed-loop adversarial multi-agent MCP testing wired into live PostHog MCP Analytics ($mcp_tool_call) traces: Round 1 swarm assault, ClickHouse forensics and PII scan, disjoint parallel root-cause fixes, and Round 2 before/after proof.",
+      "description": "Closed-loop adversarial multi-agent MCP testing wired into live PostHog MCP Analytics ($mcp_tool_call and $ai_generation) traces, with optional live multichannel bot correlation, ClickHouse forensics and PII scans, disjoint parallel root-cause fixes, and Round 2 proof.",
       "skills": ["poteto-war"]
     }
   ]
